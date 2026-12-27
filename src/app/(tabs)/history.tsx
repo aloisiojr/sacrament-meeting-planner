@@ -271,7 +271,7 @@ const styles = StyleSheet.create({
   container: { flex: 1 },
   header: { paddingHorizontal: 16, paddingTop: 12, paddingBottom: 8 },
   title: { fontSize: 22, fontWeight: '700' },
-  searchContainer: { paddingHorizontal: 16, paddingBottom: 8 },
+  searchContainer: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingBottom: 8 },
   segmentedControl: {
     flexDirection: 'row',
     borderRadius: 8,

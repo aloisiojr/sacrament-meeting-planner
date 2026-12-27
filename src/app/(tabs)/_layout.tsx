@@ -2,7 +2,7 @@ import { Tabs } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { useTheme } from '../../contexts/ThemeContext';
 import { ExitConfirmation } from '../../components/ExitConfirmation';
-import { HomeIcon, ClipboardListIcon, SettingsIcon } from '../../components/icons';
+import { HomeIcon, ClipboardListIcon, HistoryIcon, SettingsIcon } from '../../components/icons';
 
 export default function TabsLayout() {
   const { t } = useTranslation();
@@ -43,6 +43,16 @@ export default function TabsLayout() {
           tabBarButtonTestID: "tab-agendas",
           tabBarIcon: ({ color, size }) => (
             <ClipboardListIcon color={color} size={size} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="history"
+        options={{
+          title: t('tabs.history'),
+          tabBarButtonTestID: "tab-history",
+          tabBarIcon: ({ color, size }) => (
+            <HistoryIcon color={color} size={size} />
           ),
         }}
       />
